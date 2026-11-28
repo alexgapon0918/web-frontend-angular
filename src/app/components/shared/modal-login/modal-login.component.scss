@@ -1,0 +1,10 @@
+@import "../../../styles/vars";
+
+form > *:not(:last-child) {
+  margin-bottom: $ksi-margin;
+}
+
+.text-center {
+  display: block;
+  text-align: center;
+}
